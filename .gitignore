@@ -1,0 +1,14 @@
+node_modules/
+dist/
+server-dist/
+.yuemail/
+vault*
+signatures/
+.env*
+*.tsbuildinfo
+.DS_Store
+.vite/
+coverage/
+.experiment-c/
+.residuals-sprint1/
+EXPERIMENT_C_REPORT.md

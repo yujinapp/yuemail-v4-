@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Yuemail</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Voice-first accessible email and document dispatch" />
+    <link rel="stylesheet" href="/src/styles/tokens.css" />
+    <link rel="stylesheet" href="/src/styles/app.css" />
+  </head>
+  <body>
+    <div
+      id="aria-polite"
+      aria-live="polite"
+      aria-atomic="true"
+      role="status"
+      class="aria-region"
+    ></div>
+    <div
+      id="aria-assertive"
+      aria-live="assertive"
+      aria-atomic="true"
+      role="alert"
+      class="aria-region"
+    ></div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
